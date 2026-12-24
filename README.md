@@ -1,29 +1,10 @@
-[![Discord Presence](https://lanyard.cnrad.dev/api/217113360200761346)](https://discord.com/users/217113360200761346)
-```zsh
-> Spike848 King of Vibecoding
-```
-
-<img align="left" src="https://raw.githubusercontent.com/Spike848/BACKCORD/main/docs/images/backcord-readme.png" alt="BACKCORD" width="200" />
-
-```csharp
-
-Scheda tecnica
-----------------
-       OS  :  Windows 11 Pro
-      CPU  :  Intel Core i9-14900KS 24-Core Processor 6,2 GHz
-      GPU  :  NVIDIA GeForce RTX 4080 SUPER
-      RAM  :  64 GB Corsair Vengeance DDR5 6000Mhz
-    Alias  :  Spike848
-  Discord  :  217113360200761346
-Languages  :  Rust, Python, C++
-  Project  :  BACKCORD
-```
-
-<p align="left">
-  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-  <img alt="#0a0a0a" src="https://placehold.co/25x20/0a0a0a/0a0a0a.png" width="25" height="20" />
-  <img alt="#3b0a0a" src="https://placehold.co/25x20/3b0a0a/3b0a0a.png" width="25" height="20" />
-  <img alt="#8b0000" src="https://placehold.co/25x20/8b0000/8b0000.png" width="25" height="20" />
-  <img alt="#e01b24" src="https://placehold.co/25x20/e01b24/e01b24.png" width="25" height="20" />
-  <img alt="#ff6b6b" src="https://placehold.co/25x20/ff6b6b/ff6b6b.png" width="25" height="20" />
+<p align="center">
+<a href="https://github.com/Spike848/BACKCORD"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-fermo.webp"><img src="assets/banner.webp" width="98.5%" alt="Spike84. Programmo in Rust, C++ e Python. King of Vibecoding."></picture></a>
+<a href="https://github.com/Spike848/BACKCORD"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/backcord-fermo.webp"><img src="assets/backcord.webp" width="32.4%" alt="BACKCORD, il client Discord in Rust"></picture></a>
+<a href="https://github.com/Spike848/BACKQUALIZER"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/backqualizer-fermo.webp"><img src="assets/backqualizer.webp" width="32.4%" alt="BACKQUALIZER, mixer e 20 effetti per la tua voce"></picture></a>
+<a href="https://github.com/Spike848/Winamp-skin-Spike84"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/winamp-fermo.webp"><img src="assets/winamp.webp" width="32.4%" alt="Winamp skin Spike84, fuoco e lava"></picture></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/langs-fermo.webp"><img src="assets/langs.webp" width="98.5%" alt="Linguaggi usati nei miei progetti: Rust, C++, C, Python, TypeScript, JavaScript, Luau, Slint, Nix, Bash, PowerShell, CMake"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/pc-fermo.webp"><img src="assets/pc.webp" width="98.5%" alt="Il mio PC: Intel Core i9-14900KS 24 core 6,2 GHz, NVIDIA GeForce RTX 4080 SUPER, 64 GB Corsair Vengeance DDR5 6000 MHz, Windows 11 Pro"></picture>
+<a href="https://discord.com/users/217113360200761346"><img src="https://lanyard.cnrad.dev/api/217113360200761346?bg=070303&borderRadius=9px" width="49%" alt="Il mio stato su Discord in tempo reale"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/id-fermo.webp"><img src="assets/id.webp" width="49%" alt="Alias Spike848. Discord 217113360200761346. Progetto: BACKCORD."></picture>
 </p>
