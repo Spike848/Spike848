@@ -1,0 +1,2 @@
+# Animazioni del profilo: Git non deve convertirle né confrontarle come testo
+*.webp binary
